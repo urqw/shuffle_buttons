@@ -6,7 +6,7 @@ A plugin for [UrqW](https://github.com/urqw/UrqW) that shuffles choice buttons.
 
 Each time before rendering a list of choice buttons (`btn`), the plugin shuffles the list and displays the buttons in a random order.
 
-The plugin and an example of its use can be found in the urqw directory. A demo of the plugin can be viewed at <https://urqw.github.io/UrqW#shuffle_buttons>
+The plugin and an example of its use can be found in the urqw directory. A demo of the plugin can be viewed at <https://urqw.github.io/shuffle_buttons>
 
 For other UrqW plugins, see the [common repository](https://github.com/urqw/plugins).
 
